@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Spa Clean AVL — Hot Tub &amp; Pool Care in Asheville, NC</title>
+<meta name="description" content="Professional hot tub and pool maintenance in Western North Carolina. Water balancing, drain & refill, deep cleaning. Woman-owned, eco-conscious, photo-documented. Book online today.">
+<meta name="keywords" content="hot tub cleaning Asheville, pool maintenance WNC, spa service Asheville NC, hot tub water balance, drain and refill, deep clean hot tub">
+<link rel="canonical" href="https://spacleanavl.com">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Spa Clean AVL — Hot Tub & Pool Care">
+<meta property="og:description" content="Crystal clear water, every time. Professional hot tub and pool maintenance across Western North Carolina.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://spacleanavl.com">
+<meta property="og:image" content="https://images.unsplash.com/photo-1772040942277-b194d9d0b648?w=1200&h=630&fit=crop">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Spa Clean AVL — Hot Tub & Pool Care">
+<meta name="twitter:description" content="Crystal clear water, every time. Professional hot tub and pool maintenance across Western North Carolina.">
+
+<!-- Structured Data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Spa Clean AVL",
+  "description": "Professional hot tub and pool maintenance in Western North Carolina",
+  "url": "https://spacleanavl.com",
+  "telephone": "(828) 270-3535",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Asheville",
+    "addressRegion": "NC",
+    "addressCountry": "US"
+  },
+  "areaServed": "Western North Carolina",
+  "priceRange": "$$",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5.0",
+    "reviewCount": "50"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How often should I have my hot tub serviced?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For residential tubs, we recommend a water balance check every 2-4 weeks and a full drain & refill every 3-4 months. Short-term rental hosts with heavy use should consider our VIP Membership for 3x/week service."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you service pools too?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes! We handle both hot tubs and pools across the Western North Carolina area, including regular maintenance, water balancing, and deep cleaning."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What area do you serve?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We serve the greater Asheville area and all of Western North Carolina, including Black Mountain, Weaverville, Hendersonville, Brevard, and surrounding communities."
+      }
+    }
+  ]
+}
+</script>
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:#1a1a2e;line-height:1.6;background:#fff;-webkit-font-smoothing:antialiased}
+
+:root{
+  --gold:#c9a96e;
+  --gold-hover:#b8944f;
+  --gold-light:#d4ba8a;
+  --dark:#0d1b1e;
+  --dark-card:#132a2f;
+  --dark-surface:#17333a;
+  --cream:#f0e6d3;
+  --cream-light:#faf6f0;
+  --teal:#5ba4a4;
+  --text:#1a1a2e;
+  --muted:#6b7280;
+  --serif:'Playfair Display',Georgia,serif;
+  --sans:'Inter',-apple-system,sans-serif;
+  --max:1200px;
+  --r:14px;
+  --rs:10px;
+}
+
+/* ═══════════ NAV ═══════════ */
+.nav{position:fixed;top:0;left:0;right:0;z-index:1000;background:rgba(13,27,30,.96);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(201,169,110,.12)}
+.nav-inner{max-width:var(--max);margin:0 auto;padding:0 2rem;height:72px;display:flex;align-items:center;justify-content:space-between}
+.nav-logo{display:flex;align-items:center;gap:.65rem;text-decoration:none}
+.nav-logo svg{width:30px;height:30px}
+.nav-logo-text{display:flex;flex-direction:column;line-height:1.15}
+.nav-logo-name{font-family:var(--serif);font-size:1.2rem;color:#fff;font-weight:600}
+.nav-logo-loc{font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.nav-links{display:flex;align-items:center;gap:2.2rem;list-style:none}
+.nav-links a{color:rgba(255,255,255,.7);text-decoration:none;font-size:.88rem;font-weight:500;transition:color .2s}
+.nav-links a:hover{color:#fff}
+.nav-cta{background:var(--gold)!important;color:var(--dark)!important;padding:.55rem 1.5rem!important;border-radius:50px;font-weight:600!important;transition:background .2s,transform .15s}
+.nav-cta:hover{background:var(--gold-hover)!important;transform:translateY(-1px)}
+.nav-toggle{display:none;background:none;border:none;color:#fff;cursor:pointer;padding:.5rem}
+.nav-toggle svg{width:24px;height:24px}
+
+/* ═══════════ HERO ═══════════ */
+.hero{position:relative;min-height:94vh;display:flex;align-items:center;background:var(--dark);overflow:hidden;padding-top:72px}
+.hero-bg{position:absolute;inset:0;background:url('https://images.unsplash.com/photo-1772040942277-b194d9d0b648?w=1600&q=80&auto=format') center/cover no-repeat}
+.hero-bg::after{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(13,27,30,.82) 0%,rgba(13,27,30,.5) 50%,rgba(13,27,30,.72) 100%)}
+.hero-inner{position:relative;z-index:2;max-width:var(--max);margin:0 auto;padding:5rem 2rem}
+.hero-badge{display:inline-flex;align-items:center;gap:.5rem;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);border-radius:50px;padding:.4rem 1.1rem;margin-bottom:1.8rem}
+.hero-badge svg{width:16px;height:16px;color:var(--gold)}
+.hero-badge span{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.75);font-weight:600}
+.hero h1{font-family:var(--serif);font-size:clamp(2.8rem,5.8vw,4.4rem);color:#fff;line-height:1.12;margin-bottom:1.4rem;max-width:660px}
+.hero h1 em{font-style:italic;color:var(--gold-light)}
+.hero-sub{color:rgba(255,255,255,.6);font-size:1.05rem;max-width:520px;margin-bottom:2.5rem;line-height:1.75}
+.hero-btns{display:flex;gap:1rem;flex-wrap:wrap}
+.btn-gold{display:inline-flex;align-items:center;gap:.5rem;background:var(--gold);color:var(--dark);padding:.85rem 2rem;border-radius:50px;font-weight:600;font-size:.95rem;text-decoration:none;border:none;cursor:pointer;transition:background .2s,transform .15s}
+.btn-gold:hover{background:var(--gold-hover);transform:translateY(-2px)}
+.btn-ghost{display:inline-flex;align-items:center;gap:.5rem;background:0 0;color:#fff;padding:.85rem 2rem;border-radius:50px;font-weight:600;font-size:.95rem;text-decoration:none;border:1.5px solid rgba(255,255,255,.3);cursor:pointer;transition:border-color .2s,background .2s}
+.btn-ghost:hover{border-color:#fff;background:rgba(255,255,255,.06)}
+
+/* ═══════════ STATS ═══════════ */
+.stats{background:var(--dark);border-top:1px solid rgba(201,169,110,.12);border-bottom:1px solid rgba(201,169,110,.12)}
+.stats-inner{max-width:var(--max);margin:0 auto;padding:1.6rem 2rem;display:flex;justify-content:center;gap:4.5rem;flex-wrap:wrap}
+.stat{text-align:center}
+.stat-val{font-family:var(--serif);font-size:1.4rem;color:var(--gold);font-weight:600}
+.stat-label{font-size:.68rem;letter-spacing:.13em;text-transform:uppercase;color:rgba(255,255,255,.4);font-weight:600;margin-top:.15rem}
+
+/* ═══════════ SECTIONS ═══════════ */
+.sec{padding:5.5rem 2rem}
+.sec-dark{background:var(--dark);color:var(--cream)}
+.sec-light{background:var(--cream-light)}
+.sec-white{background:#fff}
+.sec-inner{max-width:var(--max);margin:0 auto}
+.sec-label{display:inline-flex;align-items:center;gap:.45rem;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--gold);margin-bottom:.85rem}
+.sec-label svg{width:16px;height:16px}
+.sec-title{font-family:var(--serif);font-size:clamp(2rem,4.2vw,2.8rem);line-height:1.18;margin-bottom:.8rem}
+.sec-dark .sec-title{color:#fff}
+.sec-sub{font-size:1rem;max-width:560px;line-height:1.7;margin-bottom:3.2rem}
+.sec-dark .sec-sub{color:rgba(240,230,211,.55)}
+.sec-light .sec-sub,.sec-white .sec-sub{color:var(--muted)}
+
+/* ═══════════ SERVICES ═══════════ */
+.svc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;margin-bottom:1.2rem}
+.svc-card{background:var(--dark-card);border-radius:var(--r);padding:2rem 1.6rem 1.6rem;border:1px solid rgba(201,169,110,.08);transition:transform .2s,border-color .2s;display:flex;flex-direction:column}
+.svc-card:hover{transform:translateY(-4px);border-color:rgba(201,169,110,.25)}
+.svc-ico{width:48px;height:48px;border-radius:var(--rs);display:flex;align-items:center;justify-content:center;margin-bottom:1.3rem;background:rgba(201,169,110,.1)}
+.svc-ico svg{width:22px;height:22px;color:var(--gold)}
+.svc-ico.teal{background:rgba(91,164,164,.1)}
+.svc-ico.teal svg{color:var(--teal)}
+.svc-card h3{font-family:var(--serif);font-size:1.15rem;color:#fff;margin-bottom:.55rem;line-height:1.3;font-weight:600}
+.svc-card p{font-size:.88rem;color:rgba(240,230,211,.5);line-height:1.65;flex:1}
+.svc-tag{display:inline-block;margin-top:1.2rem;font-size:.62rem;letter-spacing:.08em;text-transform:uppercase;font-weight:700;padding:5px 12px;border-radius:6px;background:rgba(201,169,110,.1);color:var(--gold)}
+.svc-tag.teal{background:rgba(91,164,164,.1);color:var(--teal)}
+.svc-row2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+
+/* ═══════════ HOW IT WORKS ═══════════ */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:3.5rem;text-align:center}
+.step-num{font-family:var(--serif);font-size:3.8rem;color:var(--gold);line-height:1;margin-bottom:1rem;opacity:.75;font-weight:400}
+.step h3{font-family:var(--serif);font-size:1.3rem;margin-bottom:.6rem;font-weight:600}
+.step p{font-size:.9rem;color:var(--muted);line-height:1.7;max-width:300px;margin:0 auto}
+
+/* ═══════════ WHY US ═══════════ */
+.why-grid{display:grid;grid-template-columns:1fr 1fr;gap:4.5rem;align-items:center}
+.why-img{border-radius:var(--r);overflow:hidden;aspect-ratio:4/3}
+.why-img img{width:100%;height:100%;object-fit:cover;display:block}
+.why-sub{font-size:.95rem;color:var(--muted);line-height:1.7;margin-bottom:.5rem;max-width:480px}
+.why-list{list-style:none;display:flex;flex-direction:column;gap:1.5rem;margin-top:2rem}
+.why-item{display:flex;align-items:flex-start;gap:1rem}
+.why-icon{width:48px;height:48px;flex-shrink:0;border-radius:50%;background:var(--cream-light);border:1px solid rgba(0,0,0,.06);display:flex;align-items:center;justify-content:center}
+.why-icon svg{width:20px;height:20px;color:var(--gold)}
+.why-item h4{font-size:.95rem;font-weight:700;margin-bottom:.1rem}
+.why-item p{font-size:.85rem;color:var(--muted);line-height:1.6}
+
+/* ═══════════ PRICING CARDS ═══════════ */
+.pricing-header{text-align:center;margin-bottom:3rem}
+.pricing-header .sec-sub{margin-left:auto;margin-right:auto;text-align:center}
+.pricing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;max-width:1000px;margin:0 auto}
+.price-card{background:var(--dark-card);border-radius:var(--r);padding:2.5rem 2rem;border:1px solid rgba(201,169,110,.08);display:flex;flex-direction:column;align-items:center;text-align:center;transition:border-color .2s,transform .2s;position:relative}
+.price-card:hover{border-color:rgba(201,169,110,.2);transform:translateY(-3px)}
+.price-card.featured{border-color:rgba(201,169,110,.35)}
+.price-badge{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--gold);color:var(--dark);font-size:.65rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700;padding:5px 16px;border-radius:50px;white-space:nowrap}
+.price-card h3{font-family:var(--serif);font-size:1.2rem;color:#fff;margin-bottom:.8rem;font-weight:600}
+.price-amount{font-family:var(--serif);font-size:3rem;color:var(--gold);line-height:1;margin-bottom:.3rem;font-weight:400}
+.price-note{font-size:.82rem;color:rgba(240,230,211,.4);margin-bottom:1.8rem}
+.price-features{list-style:none;width:100%;text-align:left;border-top:1px solid rgba(201,169,110,.1);padding-top:1.5rem;margin-bottom:2rem;flex:1}
+.price-features li{display:flex;align-items:center;gap:.65rem;padding:.5rem 0;font-size:.88rem;color:rgba(240,230,211,.7);border-bottom:1px solid rgba(201,169,110,.06)}
+.price-features li:last-child{border-bottom:none}
+.price-features li svg{width:16px;height:16px;color:var(--teal);flex-shrink:0}
+.price-btn{width:100%;padding:.8rem;border-radius:50px;font-size:.9rem;font-weight:600;cursor:pointer;font-family:var(--sans);transition:background .2s,transform .15s;text-decoration:none;display:block;text-align:center}
+.price-btn-gold{background:var(--gold);color:var(--dark);border:none}
+.price-btn-gold:hover{background:var(--gold-hover);transform:translateY(-1px)}
+.price-btn-outline{background:transparent;color:var(--cream);border:1.5px solid rgba(201,169,110,.3)}
+.price-btn-outline:hover{border-color:var(--gold);background:rgba(201,169,110,.06)}
+
+/* ═══════════ BOOKING ═══════════ */
+.booking-sec{background:var(--cream-light)}
+.booking-container{max-width:680px;margin:0 auto;background:#fff;border-radius:var(--r);padding:2.5rem;box-shadow:0 4px 28px rgba(0,0,0,.06)}
+.bk-dots{display:flex;justify-content:center;gap:.5rem;margin-bottom:2rem}
+.bk-dot{width:10px;height:10px;border-radius:50%;background:#e0e0e0;transition:background .3s}
+.bk-dot.active{background:var(--gold)}
+.bk-dot.done{background:var(--teal)}
+.bk-panel{display:none}
+.bk-panel.active{display:block}
+.bk-panel h3{font-family:var(--serif);font-size:1.4rem;margin-bottom:.5rem;text-align:center;font-weight:600}
+.bk-panel .bk-sub{text-align:center;color:var(--muted);font-size:.9rem;margin-bottom:1.8rem}
+.svc-opt{padding:1rem 1.2rem;border:1.5px solid #e8e8e8;border-radius:var(--rs);margin-bottom:.6rem;cursor:pointer;transition:border-color .2s,background .2s;display:flex;justify-content:space-between;align-items:center}
+.svc-opt:hover{border-color:var(--gold);background:rgba(201,169,110,.03)}
+.svc-opt.sel{border-color:var(--gold);background:rgba(201,169,110,.07)}
+.svc-opt .so-name{font-weight:600;font-size:.95rem}
+.svc-opt .so-meta{font-size:.8rem;color:var(--muted);margin-top:.15rem}
+.svc-opt .so-price{font-weight:700;color:var(--gold);font-size:1.05rem;white-space:nowrap}
+.cal-hdr{display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem}
+.cal-hdr h4{font-family:var(--serif);font-size:1.1rem;font-weight:600}
+.cal-nav{background:none;border:1.5px solid #e0e0e0;border-radius:50%;width:34px;height:34px;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:border-color .2s}
+.cal-nav:hover{border-color:var(--gold)}
+.cal-nav svg{width:16px;height:16px;color:var(--text)}
+.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center;margin-bottom:1.5rem}
+.cal-lbl{font-size:.68rem;font-weight:600;color:var(--muted);text-transform:uppercase;padding:.4rem 0}
+.cal-d{padding:.55rem 0;border-radius:8px;font-size:.88rem;cursor:pointer;transition:background .15s,color .15s;border:none;background:none;font-family:var(--sans)}
+.cal-d:hover:not(.dis):not(.emp){background:rgba(201,169,110,.1)}
+.cal-d.sel{background:var(--gold);color:#fff;font-weight:600}
+.cal-d.dis{color:#ccc;cursor:default}
+.cal-d.emp{cursor:default}
+.cal-d.tod{font-weight:700;color:var(--gold)}
+.time-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem}
+.time-btn{padding:.65rem .5rem;text-align:center;border:1.5px solid #e8e8e8;border-radius:var(--rs);font-size:.88rem;font-weight:500;cursor:pointer;transition:border-color .2s,background .2s;background:#fff;font-family:var(--sans)}
+.time-btn:hover{border-color:var(--gold);background:rgba(201,169,110,.03)}
+.time-btn.sel{border-color:var(--gold);background:rgba(201,169,110,.08);color:var(--gold);font-weight:700}
+.fg{margin-bottom:1rem}
+.fg label{display:block;font-size:.82rem;font-weight:600;margin-bottom:.3rem;color:var(--text)}
+.fg input,.fg textarea{width:100%;padding:.7rem 1rem;border:1.5px solid #e0e0e0;border-radius:var(--rs);font-size:.92rem;font-family:var(--sans);transition:border-color .2s;outline:none}
+.fg input:focus,.fg textarea:focus{border-color:var(--gold)}
+.fg textarea{resize:vertical;min-height:80px}
+.fg-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.btn-book{width:100%;padding:.9rem;background:var(--gold);color:var(--dark);border:none;border-radius:50px;font-size:1rem;font-weight:700;cursor:pointer;font-family:var(--sans);transition:background .2s,transform .15s;margin-top:.5rem}
+.btn-book:hover{background:var(--gold-hover);transform:translateY(-1px)}
+.btn-book:disabled{opacity:.5;cursor:not-allowed;transform:none}
+.btn-back{display:inline-flex;align-items:center;gap:.3rem;background:none;border:none;color:var(--muted);font-size:.85rem;cursor:pointer;margin-bottom:1rem;font-family:var(--sans)}
+.btn-back:hover{color:var(--text)}
+.confirm-card{text-align:center;padding:2rem 1rem}
+.confirm-check{width:64px;height:64px;border-radius:50%;background:rgba(91,164,164,.12);display:flex;align-items:center;justify-content:center;margin:0 auto 1.2rem}
+.confirm-check svg{width:32px;height:32px;color:var(--teal)}
+.confirm-detail{background:var(--cream-light);border-radius:var(--rs);padding:1.2rem;margin:1.5rem 0;text-align:left;font-size:.9rem}
+.confirm-detail div{display:flex;justify-content:space-between;padding:.3rem 0}
+.confirm-detail .cd-l{color:var(--muted)}
+
+/* ═══════════ FAQ ═══════════ */
+.faq-list{max-width:720px;margin:0 auto}
+.faq-item{border-bottom:1px solid #e8e8e8;padding:1.2rem 0}
+.faq-q{display:flex;justify-content:space-between;align-items:center;cursor:pointer;width:100%;background:none;border:none;text-align:left;font-family:var(--sans);font-size:1rem;font-weight:600;color:var(--text);padding:0}
+.faq-q svg{width:20px;height:20px;color:var(--muted);transition:transform .3s;flex-shrink:0}
+.faq-item.open .faq-q svg{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease}
+.faq-item.open .faq-a{max-height:300px;padding-top:.8rem}
+.faq-a p{font-size:.9rem;color:var(--muted);line-height:1.7}
+
+/* ═══════════ SUBSCRIBE ═══════════ */
+.sub-inner{max-width:520px;margin:0 auto;text-align:center}
+.sub-form{display:flex;gap:.6rem;margin-top:1.5rem}
+.sub-form input{flex:1;padding:.75rem 1.2rem;border:1.5px solid rgba(201,169,110,.2);border-radius:50px;font-size:.92rem;font-family:var(--sans);background:rgba(255,255,255,.06);color:#fff;outline:none;transition:border-color .2s}
+.sub-form input::placeholder{color:rgba(255,255,255,.3)}
+.sub-form input:focus{border-color:var(--gold)}
+.sub-form button{padding:.75rem 1.8rem;background:var(--gold);color:var(--dark);border:none;border-radius:50px;font-weight:700;font-size:.9rem;cursor:pointer;font-family:var(--sans);white-space:nowrap;transition:background .2s}
+.sub-form button:hover{background:var(--gold-hover)}
+.sub-msg{margin-top:.8rem;font-size:.85rem;color:var(--teal);display:none}
+
+/* ═══════════ MY BOOKINGS ═══════════ */
+.mb-bar{background:var(--dark-card);border-radius:var(--rs);padding:1.2rem 1.5rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-top:3rem;flex-wrap:wrap}
+.mb-bar p{font-size:.9rem;color:rgba(240,230,211,.5)}
+.mb-form{display:flex;gap:.5rem}
+.mb-bar input{padding:.55rem 1rem;border:1.5px solid rgba(201,169,110,.18);border-radius:50px;font-size:.85rem;background:rgba(255,255,255,.05);color:#fff;outline:none;font-family:var(--sans);width:240px}
+.mb-bar input::placeholder{color:rgba(255,255,255,.25)}
+.mb-bar button{padding:.55rem 1.2rem;background:rgba(201,169,110,.12);color:var(--gold);border:1px solid rgba(201,169,110,.2);border-radius:50px;font-size:.82rem;font-weight:600;cursor:pointer;font-family:var(--sans);transition:background .2s}
+.mb-bar button:hover{background:rgba(201,169,110,.22)}
+.mb-res{margin-top:1rem;display:none}
+.mb-res .mbr{background:rgba(255,255,255,.04);border:1px solid rgba(201,169,110,.08);border-radius:var(--rs);padding:1rem 1.2rem;margin-bottom:.5rem;display:flex;justify-content:space-between;align-items:center;font-size:.9rem;color:var(--cream)}
+.mbr-st{font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;padding:3px 10px;border-radius:20px;background:rgba(91,164,164,.15);color:var(--teal)}
+.mbr-none{text-align:center;padding:1.5rem;color:rgba(240,230,211,.4);font-size:.9rem}
+
+/* ═══════════ FOOTER ═══════════ */
+.footer{background:var(--dark);border-top:1px solid rgba(201,169,110,.08);padding:3rem 2rem 2rem}
+.footer-inner{max-width:var(--max);margin:0 auto;display:flex;justify-content:space-between;align-items:flex-start;gap:2rem;flex-wrap:wrap}
+.footer-brand{max-width:280px}
+.footer-brand-name{font-family:var(--serif);font-size:1.2rem;color:#fff;margin-bottom:.5rem;font-weight:600}
+.footer-brand p{font-size:.85rem;color:rgba(240,230,211,.4);line-height:1.6}
+.footer-links{display:flex;gap:3rem}
+.footer-col h4{font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:.8rem}
+.footer-col a{display:block;color:rgba(240,230,211,.45);text-decoration:none;font-size:.88rem;padding:.2rem 0;transition:color .2s}
+.footer-col a:hover{color:#fff}
+.footer-btm{max-width:var(--max);margin:2rem auto 0;padding-top:1.5rem;border-top:1px solid rgba(201,169,110,.06);text-align:center;font-size:.76rem;color:rgba(240,230,211,.25)}
+
+/* ═══════════ UTILITY ═══════════ */
+.spinner{width:20px;height:20px;border:2.5px solid rgba(201,169,110,.2);border-top-color:var(--gold);border-radius:50%;animation:spin .7s linear infinite;margin:0 auto}
+@keyframes spin{to{transform:rotate(360deg)}}
+.tc{text-align:center}
+
+/* ═══════════ RESPONSIVE ═══════════ */
+@media(max-width:1024px){
+  .svc-grid{grid-template-columns:repeat(2,1fr)}
+  .pricing-grid{grid-template-columns:repeat(3,1fr);gap:1rem}
+  .why-grid{gap:2.5rem}
+}
+@media(max-width:768px){
+  .nav-links{display:none}
+  .nav-links.open{display:flex;flex-direction:column;position:absolute;top:72px;left:0;right:0;background:var(--dark);padding:1.5rem 2rem;border-bottom:1px solid rgba(201,169,110,.12);gap:1rem}
+  .nav-toggle{display:block}
+  .hero{min-height:80vh}
+  .hero h1{font-size:2.4rem}
+  .stats-inner{gap:2rem}
+  .svc-grid{grid-template-columns:1fr}
+  .svc-row2{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr;gap:2rem}
+  .why-grid{grid-template-columns:1fr}
+  .pricing-grid{grid-template-columns:1fr;max-width:380px}
+  .time-grid{grid-template-columns:repeat(2,1fr)}
+  .fg-row{grid-template-columns:1fr}
+  .sub-form{flex-direction:column}
+  .mb-bar{flex-direction:column;align-items:stretch;text-align:center}
+  .mb-form{flex-direction:column}
+  .mb-bar input{width:100%}
+  .footer-inner{flex-direction:column}
+  .footer-links{gap:2rem}
+  .booking-container{padding:1.5rem}
+}
+@media(max-width:480px){
+  .sec{padding:3.5rem 1.2rem}
+  .hero-inner{padding:3rem 1.2rem}
+}
+</style>
+</head>
+<body>
+
+<!-- ═══ NAV ═══ -->
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="#" class="nav-logo">
+      <svg viewBox="0 0 30 30" fill="none"><path d="M15 2L3 8.5v13L15 28l12-6.5v-13L15 2z" fill="none" stroke="#c9a96e" stroke-width="1.5"/><path d="M15 9l-6 3.25v6.5L15 22l6-3.25v-6.5L15 9z" fill="#c9a96e" opacity=".25"/><circle cx="15" cy="15" r="3" fill="#c9a96e"/></svg>
+      <div class="nav-logo-text">
+        <span class="nav-logo-name">Spa Clean</span>
+        <span class="nav-logo-loc">Asheville, NC</span>
+      </div>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#why">Why Us</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#book" class="nav-cta">Book a Visit</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+  </div>
+</nav>
+
+<!-- ═══ HERO ═══ -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-inner">
+    <div class="hero-badge">
+      <svg viewBox="0 0 16 16" fill="none"><path d="M8 1l1.5 3.5L13 6l-2.5 2.5L11 13 8 11l-3 2 .5-4.5L3 6l3.5-1.5L8 1z" fill="currentColor"/></svg>
+      <span>Woman-Owned &middot; Asheville, NC</span>
+    </div>
+    <h1>Crystal clear water,<br><em>every time.</em></h1>
+    <p class="hero-sub">Professional hot tub and pool care for rental properties and homeowners across Western North Carolina. We handle the chemistry, the cleaning, and the reporting so you never worry about your water.</p>
+    <div class="hero-btns">
+      <a href="#book" class="btn-gold">Schedule Service <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10m-4-4l4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a href="#services" class="btn-ghost">View Services</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ STATS ═══ -->
+<div class="stats">
+  <div class="stats-inner">
+    <div class="stat"><div class="stat-val">100+</div><div class="stat-label">Tubs &amp; Pools Serviced</div></div>
+    <div class="stat"><div class="stat-val">5.0</div><div class="stat-label">Google Rating</div></div>
+    <div class="stat"><div class="stat-val">WNC</div><div class="stat-label">Service Area</div></div>
+  </div>
+</div>
+
+<!-- ═══ SERVICES ═══ -->
+<section class="sec sec-dark" id="services">
+  <div class="sec-inner">
+    <span class="sec-label"><svg viewBox="0 0 16 16" fill="none"><path d="M8 1l1.5 3.5L13 6l-2.5 2.5L11 13 8 11l-3 2 .5-4.5L3 6l3.5-1.5L8 1z" fill="currentColor"/></svg> What We Do</span>
+    <h2 class="sec-title">Expert hot tub &amp; pool care</h2>
+    <p class="sec-sub">From routine water checks to full restoration, we keep your water balanced, clean, and guest-ready year round.</p>
+    <div class="svc-grid">
+      <div class="svc-card">
+        <div class="svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v6m0 8v6M2 12h6m8 0h6M4.93 4.93l4.24 4.24m5.66 5.66l4.24 4.24M19.07 4.93l-4.24 4.24M9.17 14.83l-4.24 4.24"/></svg></div>
+        <h3>Water Chemistry Balancing</h3>
+        <p>Precise testing and treatment of chlorine, bromine, pH, alkalinity, and calcium. We carry every chemical your tub or pool needs, every visit.</p>
+        <span class="svc-tag">Hot Tubs &amp; Pools</span>
+      </div>
+      <div class="svc-card">
+        <div class="svc-ico teal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg></div>
+        <h3>Deep Clean &amp; Sanitization</h3>
+        <p>Vacuuming, waterline wipe-down, surface sanitization, and filter cleaning. Before-and-after photos included with every service.</p>
+        <span class="svc-tag teal">Every Visit</span>
+      </div>
+      <div class="svc-card">
+        <div class="svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 5H2v7l6.29 6.29a1 1 0 001.42 0l5.58-5.58a1 1 0 000-1.42L9 5z"/><circle cx="6" cy="9" r="1"/></svg></div>
+        <h3>Equipment Inspection</h3>
+        <p>We check fill levels, pump operation, jets, seals, covers, and filtration systems. Any issues get flagged with repair recommendations and trusted local referrals.</p>
+        <span class="svc-tag">Documented Report</span>
+      </div>
+      <div class="svc-card">
+        <div class="svc-ico teal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/><path d="M9 22V12h6v10"/></svg></div>
+        <h3>Rental Property Monitoring</h3>
+        <p>Scheduled visits between guest turnovers for hot tubs and pools. Every guest steps into pristine water, and every owner gets a condition report with photos.</p>
+        <span class="svc-tag teal">For STR Hosts</span>
+      </div>
+    </div>
+    <div class="svc-row2">
+      <div class="svc-card">
+        <div class="svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+        <h3>Pool Maintenance</h3>
+        <p>Full-service pool care including skimming, chemical balancing, filter maintenance, and seasonal opening and closing. We keep your pool swim-ready all season.</p>
+        <span class="svc-tag">Seasonal &amp; Recurring</span>
+      </div>
+      <div class="svc-card">
+        <div class="svc-ico teal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg></div>
+        <h3>Drain, Clean &amp; Refill</h3>
+        <p>Complete hot tub drain-and-refill service with interior scrub, jet flush, and fresh water chemistry setup. Recommended every 3–4 months for optimal performance.</p>
+        <span class="svc-tag teal">Deep Service</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ HOW IT WORKS ═══ -->
+<section class="sec sec-white" id="how">
+  <div class="sec-inner">
+    <div class="tc">
+      <span class="sec-label"><svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.5"/><path d="M8 4v4l3 1.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg> How It Works</span>
+      <h2 class="sec-title" style="margin:0 auto .8rem">Three steps to perfect water</h2>
+      <p class="sec-sub" style="margin:0 auto 3.2rem;text-align:center">No contracts, no hassle. Just reliable, professional hot tub care whenever you need it.</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">01</div>
+        <h3>Book Online</h3>
+        <p>Pick your service and choose a time that works. We'll confirm within the hour.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">02</div>
+        <h3>We Show Up</h3>
+        <p>Our technician arrives on time, tests your water, and performs the service with precision.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">03</div>
+        <h3>Get Your Report</h3>
+        <p>Before/after photos, chemical readings, and recommendations. Full transparency, every time.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ WHY US ═══ -->
+<section class="sec sec-light" id="why">
+  <div class="sec-inner">
+    <div class="why-grid">
+      <div class="why-img">
+        <img src="https://images.unsplash.com/photo-1768178540284-ab256d312e61?w=800&q=80&auto=format" alt="A-frame cabin with pool" loading="lazy">
+      </div>
+      <div>
+        <span class="sec-label"><svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.5"/><path d="M7 12l3 3 7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" transform="translate(-3,-3) scale(.8)"/></svg> Why Spa Clean</span>
+        <h2 class="sec-title">We treat your water like our own</h2>
+        <p class="why-sub">Years of hands-on experience, strong local connections, and a genuine commitment to doing it right — for hot tubs and pools alike.</p>
+        <ul class="why-list">
+          <li class="why-item">
+            <div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+            <div><h4>Woman-Owned, Locally Operated</h4><p>Based in Arden, NC. We know the mountains, the water, and the properties around here.</p></div>
+          </li>
+          <li class="why-item">
+            <div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg></div>
+            <div><h4>Photo-Documented Every Visit</h4><p>Before and after photos so you always see exactly what was done. Essential for remote rental owners.</p></div>
+          </li>
+          <li class="why-item">
+            <div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="M7 12l3 3 7-7"/></svg></div>
+            <div><h4>Eco-Conscious Practices</h4><p>We reuse chemical containers, neutralize chlorine before draining, and use small vehicles to minimize our footprint.</p></div>
+          </li>
+          <li class="why-item">
+            <div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg></div>
+            <div><h4>Trusted Repair Network</h4><p>Strong connections with local hot tub and pool service companies. If we find an issue, we connect you with the right people fast.</p></div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PRICING ═══ -->
+<section class="sec sec-dark" id="pricing">
+  <div class="sec-inner">
+    <div class="pricing-header">
+      <span class="sec-label"><svg viewBox="0 0 16 16" fill="none"><rect x="2" y="4" width="12" height="9" rx="1" stroke="currentColor" stroke-width="1.5"/><path d="M2 7h12" stroke="currentColor" stroke-width="1.5"/></svg> Pricing</span>
+      <h2 class="sec-title">Simple, transparent pricing</h2>
+      <p class="sec-sub" style="margin-left:auto;margin-right:auto;text-align:center">No contracts. No hidden fees. All chemicals included.</p>
+    </div>
+    <div class="pricing-grid">
+      <!-- Card 1 -->
+      <div class="price-card">
+        <h3>Single Visit</h3>
+        <div class="price-amount">$75</div>
+        <div class="price-note">Starting price · your chemicals</div>
+        <ul class="price-features">
+          <li><svg viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.5 3.5L13 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Full 1-hour service</li>
+          <li><svg viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.5 3.5L13 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Water chemistry balancing</li>
+          <li><svg viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.5 3.5L13 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Clean, vacuum &amp; sanitize</li>
+          <li><svg viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.5 3.5L13 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Photo documentation</li>
+          <li><svg viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.5 3.5L13 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Equipment inspection</li>
+        </ul>
+        <a href="#book" class="price-btn price-btn-outline">Book Now</a>
+      </div>
+      <!-- Card 2 — Featured -->
+      <div class="price-card featured">
+        <div class="price-badge">Most Popular</div>
+        <h3>VIP Membership</h3>
+        <div class="price-amount">$200</div>
+        <div class="price-note">per week · 3x visits</div>
+        <ul class="price-features">
+          <li><svg viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.5 3.5L13 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Everything in Single Visit</li>
+          <li><svg viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.5 3.5L13 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Priority scheduling</li>
+          <li><svg viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.5 3.5L13 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Guest-turnover ready</li>
+          <li><svg viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.5 3.5L13 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Detailed condition reports</li>
+          <li><svg viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.5 3.5L13 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Cancel anytime</li>
+        </ul>
+        <a href="#book" class="price-btn price-btn-gold">Get Started</a>
+      </div>
+      <!-- Card 3 -->
+      <div class="price-card">
+        <h3>Deep Service</h3>
+        <div class="price-amount" style="font-size:2.4rem">$260–$425</div>
+        <div class="price-note">drain &amp; refill · deep clean</div>
+        <ul class="price-features">
+          <li><svg viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.5 3.5L13 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Drain &amp; Refill ($260)</li>
+          <li><svg viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.5 3.5L13 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Deep Clean / Rescue ($425)</li>
+          <li><svg viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.5 3.5L13 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Full restoration available</li>
+          <li><svg viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.5 3.5L13 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Owner photo reports</li>
+          <li><svg viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.5 3.5L13 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Trusted repair network</li>
+        </ul>
+        <a href="#book" class="price-btn price-btn-outline">Get a Quote</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ BOOKING ═══ -->
+<section class="sec booking-sec" id="book">
+  <div class="sec-inner tc" style="margin-bottom:2rem">
+    <span class="sec-label"><svg viewBox="0 0 16 16" fill="none"><rect x="2" y="2" width="12" height="12" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M2 6h12" stroke="currentColor" stroke-width="1.5"/><path d="M5 0v4M11 0v4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg> Book Online</span>
+    <h2 class="sec-title">Schedule your service</h2>
+    <p class="sec-sub" style="margin:0 auto 0;text-align:center">Pick a service, choose your time, and we'll handle the rest.</p>
+  </div>
+  <div class="booking-container" id="bookingWidget">
+    <div class="bk-dots">
+      <div class="bk-dot active" data-step="0"></div>
+      <div class="bk-dot" data-step="1"></div>
+      <div class="bk-dot" data-step="2"></div>
+      <div class="bk-dot" data-step="3"></div>
+    </div>
+    <!-- Step 1: Service -->
+    <div class="bk-panel active" id="bpService">
+      <h3>Choose a Service</h3>
+      <p class="bk-sub">Select the service you need</p>
+      <div id="serviceList"><div class="spinner"></div></div>
+    </div>
+    <!-- Step 2: Date -->
+    <div class="bk-panel" id="bpDate">
+      <button class="btn-back" onclick="goStep(0)">&larr; Back</button>
+      <h3>Pick a Date</h3>
+      <p class="bk-sub">Choose your preferred day</p>
+      <div class="cal-hdr">
+        <button class="cal-nav" onclick="calNav(-1)"><svg viewBox="0 0 16 16" fill="none"><path d="M10 4l-4 4 4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <h4 id="calMonth"></h4>
+        <button class="cal-nav" onclick="calNav(1)"><svg viewBox="0 0 16 16" fill="none"><path d="M6 4l4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      </div>
+      <div class="cal-grid" id="calGrid"></div>
+    </div>
+    <!-- Step 3: Time -->
+    <div class="bk-panel" id="bpTime">
+      <button class="btn-back" onclick="goStep(1)">&larr; Back</button>
+      <h3>Pick a Time</h3>
+      <p class="bk-sub" id="timeSub">Available slots for your date</p>
+      <div class="time-grid" id="timeSlots"><div class="spinner"></div></div>
+      <button class="btn-book" id="timeNext" style="display:none;margin-top:1.2rem" onclick="goStep(3)">Continue</button>
+    </div>
+    <!-- Step 4: Info -->
+    <div class="bk-panel" id="bpInfo">
+      <button class="btn-back" onclick="goStep(2)">&larr; Back</button>
+      <h3>Your Information</h3>
+      <p class="bk-sub">Almost there! Fill in your details to confirm.</p>
+      <form id="bookForm" onsubmit="submitBooking(event)">
+        <div class="fg-row">
+          <div class="fg"><label>First Name *</label><input type="text" id="bfFirst" required></div>
+          <div class="fg"><label>Last Name</label><input type="text" id="bfLast"></div>
+        </div>
+        <div class="fg-row">
+          <div class="fg"><label>Email *</label><input type="email" id="bfEmail" required></div>
+          <div class="fg"><label>Phone</label><input type="tel" id="bfPhone"></div>
+        </div>
+        <div class="fg"><label>Notes (optional)</label><textarea id="bfNote" placeholder="Hot tub brand, access instructions, anything we should know..."></textarea></div>
+        <button type="submit" class="btn-book" id="submitBtn">Confirm Booking</button>
+      </form>
+    </div>
+    <!-- Step 5: Confirmed -->
+    <div class="bk-panel" id="bpConfirm">
+      <div class="confirm-card">
+        <div class="confirm-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 13l4 4L19 7"/></svg></div>
+        <h3 style="font-family:var(--serif);font-size:1.6rem;margin-bottom:.4rem">You're booked!</h3>
+        <p style="color:var(--muted);font-size:.95rem">We'll send a confirmation and reminder before your appointment.</p>
+        <div class="confirm-detail" id="confirmDetails"></div>
+        <p style="font-size:.85rem;color:var(--muted);margin-top:1rem">Questions? Call or text <strong>(828) 270-3535</strong></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FAQ ═══ -->
+<section class="sec sec-white" id="faq">
+  <div class="sec-inner">
+    <div class="tc" style="margin-bottom:2.5rem">
+      <span class="sec-label"><svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.5"/><path d="M6 6a2 2 0 114 0c0 1-1.5 1.5-2 2.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="8" cy="12" r=".5" fill="currentColor"/></svg> FAQ</span>
+      <h2 class="sec-title">Common questions</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">How often should I have my hot tub serviced?<svg viewBox="0 0 20 20" fill="none"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><div class="faq-a"><p>For residential tubs, we recommend a water balance check every 2–4 weeks and a full drain &amp; refill every 3–4 months. Short-term rental hosts with heavy use should consider our VIP Membership for 3x/week service.</p></div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Do you bring your own chemicals?<svg viewBox="0 0 20 20" fill="none"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><div class="faq-a"><p>We offer both options! Our Water Balance service starts at $75 using your chemicals, or $90 with our premium eco-friendly products. Both include a full test, adjustment, and photo-documented report.</p></div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">What area do you serve?<svg viewBox="0 0 20 20" fill="none"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><div class="faq-a"><p>We serve the greater Asheville area and all of Western North Carolina, including Black Mountain, Weaverville, Hendersonville, Brevard, and surrounding mountain communities.</p></div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Do you service pools too?<svg viewBox="0 0 20 20" fill="none"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><div class="faq-a"><p>Yes! We handle both hot tubs and pools — routine water balance, drain and refill, deep cleaning, you name it.</p></div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">What if my tub is in really bad shape?<svg viewBox="0 0 20 20" fill="none"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><div class="faq-a"><p>That's our Deep Clean service ($425). We purge the lines, deep scrub the shell, replace the water, and bring it back to like-new condition. No judgment, just results.</p></div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Can I cancel or reschedule?<svg viewBox="0 0 20 20" fill="none"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><div class="faq-a"><p>Absolutely. Just give us at least 24 hours' notice and we'll happily reschedule. Call or text (828) 270-3535 anytime.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ SUBSCRIBE + MY BOOKINGS ═══ -->
+<section class="sec sec-dark" id="connect">
+  <div class="sec-inner">
+    <div class="sub-inner">
+      <span class="sec-label"><svg viewBox="0 0 16 16" fill="none"><rect x="1" y="4" width="14" height="9" rx="1.5" stroke="currentColor" stroke-width="1.5"/><path d="M1 4l7 5 7-5" stroke="currentColor" stroke-width="1.5"/></svg> Stay in the Loop</span>
+      <h2 class="sec-title" style="color:#fff">Tips, deals &amp; seasonal reminders</h2>
+      <p style="color:rgba(240,230,211,.45);font-size:.95rem">Hot tub care tips, exclusive discounts, and seasonal drain reminders. No spam, ever.</p>
+      <form class="sub-form" id="subForm" onsubmit="submitSub(event)">
+        <input type="email" placeholder="Your email address" id="subEmail" required>
+        <button type="submit">Subscribe</button>
+      </form>
+      <div class="sub-msg" id="subMsg">You're in! Watch your inbox.</div>
+    </div>
+    <div class="mb-bar">
+      <p>Have an upcoming appointment? Look up your bookings here.</p>
+      <div class="mb-form">
+        <input type="email" placeholder="Your email" id="mbEmail">
+        <button onclick="lookupBookings()">My Bookings</button>
+      </div>
+    </div>
+    <div class="mb-res" id="mbResults"></div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ═══ -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="footer-brand-name">Spa Clean AVL</div>
+      <p>Professional hot tub and pool care in Western North Carolina. Woman-owned, eco-conscious, crystal clear results.</p>
+    </div>
+    <div class="footer-links">
+      <div class="footer-col">
+        <h4>Services</h4>
+        <a href="#services">Water Balance</a>
+        <a href="#services">Drain &amp; Refill</a>
+        <a href="#services">Deep Clean</a>
+        <a href="#services">VIP Membership</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="#why">About Us</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <a href="tel:8282703535">(828) 270-3535</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-btm">&copy; 2026 Spa Clean AVL. All rights reserved. Asheville, North Carolina.</div>
+</footer>
+
+<script>
+/* NAV */
+document.getElementById('navToggle').addEventListener('click',()=>{document.getElementById('navLinks').classList.toggle('open')});
+document.querySelectorAll('.nav-links a').forEach(a=>{a.addEventListener('click',()=>document.getElementById('navLinks').classList.remove('open'))});
+
+/* FAQ */
+function toggleFaq(btn){btn.closest('.faq-item').classList.toggle('open')}
+
+/* BOOKING STATE */
+const B={step:0,services:[],sel:null,date:null,time:null,cY:new Date().getFullYear(),cM:new Date().getMonth()};
+const panels=['bpService','bpDate','bpTime','bpInfo','bpConfirm'];
+const dots=document.querySelectorAll('.bk-dot');
+function goStep(i){
+  B.step=i;
+  panels.forEach((id,x)=>document.getElementById(id).classList.toggle('active',x===i));
+  dots.forEach((d,x)=>{d.classList.remove('active','done');if(x<i)d.classList.add('done');if(x===i)d.classList.add('active')});
+}
+
+/* SERVICES */
+async function loadServices(){
+  const el=document.getElementById('serviceList');
+  try{const r=await fetch('/api/services');const d=await r.json();B.services=d.services||[]}
+  catch(e){B.services=[
+    {id:'wb-cust',name:'Water Balance (your chemicals)',price:7500,duration:60,description:'Full test & balance using your existing chemicals'},
+    {id:'wb-sc',name:'Water Balance (our chemicals)',price:9000,duration:60,description:'Full test & balance with Spa Clean premium chemicals'},
+    {id:'vip',name:'VIP Membership (3x/week)',price:20000,duration:55,description:'Weekly service for high-turnover STRs'},
+    {id:'drain',name:'Drain & Refill',price:26000,duration:180,description:'Complete water replacement, filter clean, fresh balance'},
+    {id:'deep',name:'Deep Clean ("Nasty Tub" Rescue)',price:42500,duration:180,description:'Full restoration for neglected tubs'},
+    {id:'labor',name:'Additional Labor / Overtime',price:9000,duration:60,description:'Billed in 15-min increments'}
+  ]}
+  renderServices();
+}
+function renderServices(){
+  const el=document.getElementById('serviceList');
+  el.innerHTML=B.services.map(s=>{
+    const p=typeof s.price==='number'?'$'+(s.price/100).toFixed(0):s.price;
+    const d=s.duration?s.duration+' min':'';
+    return `<div class="svc-opt" onclick="pickSvc('${s.id}',this)"><div><div class="so-name">${s.name}</div><div class="so-meta">${d}${s.description?' — '+s.description:''}</div></div><div class="so-price">${p}</div></div>`;
+  }).join('');
+}
+function pickSvc(id,el){
+  B.sel=B.services.find(s=>s.id===id);
+  document.querySelectorAll('.svc-opt').forEach(o=>o.classList.remove('sel'));
+  el.classList.add('sel');
+  setTimeout(()=>{goStep(1);renderCal()},250);
+}
+
+/* CALENDAR */
+const MO=['January','February','March','April','May','June','July','August','September','October','November','December'];
+const DA=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+function renderCal(){
+  document.getElementById('calMonth').textContent=MO[B.cM]+' '+B.cY;
+  const g=document.getElementById('calGrid'),today=new Date();today.setHours(0,0,0,0);
+  const f=new Date(B.cY,B.cM,1),l=new Date(B.cY,B.cM+1,0);
+  let h=DA.map(d=>`<div class="cal-lbl">${d}</div>`).join('');
+  for(let i=0;i<f.getDay();i++)h+='<div class="cal-d emp"></div>';
+  for(let d=1;d<=l.getDate();d++){
+    const dt=new Date(B.cY,B.cM,d),past=dt<today,sun=dt.getDay()===0,td=dt.getTime()===today.getTime();
+    const s=B.date&&dt.toDateString()===B.date.toDateString();
+    let c='cal-d';if(past||sun)c+=' dis';if(td)c+=' tod';if(s)c+=' sel';
+    h+=`<button class="${c}" ${past||sun?'disabled':''} onclick="pickDate(${B.cY},${B.cM},${d})">${d}</button>`;
+  }
+  g.innerHTML=h;
+}
+function calNav(dir){B.cM+=dir;if(B.cM>11){B.cM=0;B.cY++}if(B.cM<0){B.cM=11;B.cY--}renderCal()}
+function pickDate(y,m,d){B.date=new Date(y,m,d);renderCal();setTimeout(()=>{goStep(2);loadTimes()},200)}
+
+/* TIME SLOTS */
+async function loadTimes(){
+  const el=document.getElementById('timeSlots'),sub=document.getElementById('timeSub'),nb=document.getElementById('timeNext');
+  el.innerHTML='<div class="spinner"></div>';nb.style.display='none';B.time=null;
+  const ds=B.date.toISOString().split('T')[0];
+  sub.textContent='Available slots for '+B.date.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'});
+  let slots=[];
+  try{const r=await fetch(`/api/availability?date=${ds}&serviceId=${B.sel?.id||''}`);const d=await r.json();slots=d.slots||[]}
+  catch(e){for(let h=9;h<=16;h++){slots.push({time:`${String(h).padStart(2,'0')}:00`,startAt:`${ds}T${String(h).padStart(2,'0')}:00:00`});if(h<16)slots.push({time:`${String(h).padStart(2,'0')}:30`,startAt:`${ds}T${String(h).padStart(2,'0')}:30:00`})}}
+  if(!slots.length){el.innerHTML='<p style="text-align:center;color:var(--muted);grid-column:1/-1;padding:2rem 0">No slots available. Try another day!</p>';return}
+  el.innerHTML=slots.map(s=>{const t=s.time||new Date(s.startAt).toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'});return `<button class="time-btn" onclick="pickTime('${s.startAt}',this)">${t}</button>`}).join('');
+}
+function pickTime(at,el){B.time=at;document.querySelectorAll('.time-btn').forEach(s=>s.classList.remove('sel'));el.classList.add('sel');document.getElementById('timeNext').style.display='block'}
+
+/* SUBMIT */
+async function submitBooking(e){
+  e.preventDefault();const btn=document.getElementById('submitBtn');btn.disabled=true;btn.textContent='Booking...';
+  const body={serviceId:B.sel?.id,startAt:B.time,customer:{firstName:document.getElementById('bfFirst').value,lastName:document.getElementById('bfLast').value,email:document.getElementById('bfEmail').value,phone:document.getElementById('bfPhone').value,note:document.getElementById('bfNote').value}};
+  try{
+    const r=await fetch('/api/book',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});const data=await r.json();
+    const p=typeof B.sel?.price==='number'?'$'+(B.sel.price/100).toFixed(0):B.sel?.price||'';
+    const dt=new Date(B.time);
+    document.getElementById('confirmDetails').innerHTML=`<div><span class="cd-l">Service</span><span>${B.sel?.name||''}</span></div><div><span class="cd-l">Date</span><span>${dt.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric',year:'numeric'})}</span></div><div><span class="cd-l">Time</span><span>${dt.toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'})}</span></div><div><span class="cd-l">Price</span><span>${p}</span></div>${data.source==='demo'?'<div style="margin-top:.5rem;font-size:.8rem;color:var(--gold);text-align:center">Demo mode — not sent to Square</div>':''}`;
+    goStep(4);
+  }catch(err){btn.disabled=false;btn.textContent='Confirm Booking';alert('Something went wrong. Call (828) 270-3535 to book directly.')}
+}
+
+/* SUBSCRIBE */
+async function submitSub(e){
+  e.preventDefault();const email=document.getElementById('subEmail').value;
+  try{await fetch('/api/subscribe',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email})})}catch(e){}
+  document.getElementById('subMsg').style.display='block';document.getElementById('subForm').reset();
+}
+
+/* MY BOOKINGS */
+async function lookupBookings(){
+  const email=document.getElementById('mbEmail').value;if(!email)return;
+  const el=document.getElementById('mbResults');el.style.display='block';el.innerHTML='<div style="text-align:center;padding:1.5rem"><div class="spinner"></div></div>';
+  try{
+    const r=await fetch(`/api/bookings?email=${encodeURIComponent(email)}`);const d=await r.json();const bk=d.bookings||[];
+    if(!bk.length){el.innerHTML='<div class="mbr-none">No upcoming bookings found for this email.</div>';return}
+    el.innerHTML=bk.map(b=>{const dt=new Date(b.startAt);return `<div class="mbr"><div><strong>${dt.toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'})}</strong> at ${dt.toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'})}</div><span class="mbr-st">${b.status||'Confirmed'}</span></div>`}).join('');
+  }catch(e){el.innerHTML='<div class="mbr-none">Could not look up bookings. Call (828) 270-3535.</div>'}
+}
+
+/* SMOOTH SCROLL */
+document.querySelectorAll('a[href^="#"]').forEach(a=>{a.addEventListener('click',e=>{const t=document.getElementById(a.getAttribute('href').slice(1));if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth',block:'start'})}})});
+
+/* INIT */
+loadServices();
+</script>
+</body>
+</html>
